@@ -1,0 +1,14 @@
+{
+  "Tomato": {
+    "companions": ["Basil", "Carrot", "Onion"],
+    "pollinators": ["Sunflower", "Marigold"]
+  },
+  "Rice": {
+    "companions": ["Azolla", "Sesbania"],
+    "pollinators": ["Lotus", "Sunflower"]
+  },
+  "Wheat": {
+    "companions": ["Chickpea", "Mustard"],
+    "pollinators": ["Coriander", "Sunflower"]
+  }
+}
